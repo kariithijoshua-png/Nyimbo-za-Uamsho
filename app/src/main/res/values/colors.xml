@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indigo">#5C6BC0</color>
+    <color name="indigo_light">#C5CAE9</color>
+    <color name="indigo_dark">#3F51B5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#212121</color>
+    <color name="hint_gray">#9E9E9E</color>
+    <color name="nav_button">#616161</color>
+    <color name="sidebar_divider">#5C6BC0</color>
+    <color name="search_dropdown_bg">#FFFFFF</color>
+    <color name="overlay_scrim">#80000000</color>
+    <color name="settings_chip">#E8EAF6</color>
+    <color name="title_blue">#3F51B5</color>
+    <color name="favorite_active">#E53935</color>
+    <color name="favorite_inactive">#9E9E9E</color>
+    <!-- Semantic colours: day values here, night values in values-night/colors.xml -->
+    <color name="surface">#FFFFFF</color>
+    <color name="text_strong">#000000</color>
+    <color name="bar_bg">#5C6BC0</color>
+    <color name="menu_bg">#C5CAE9</color>
+    <color name="menu_header_bg">#C5CAE9</color>
+    <color name="menu_selected">#9FA8DA</color>
+    <color name="divider">#5C6BC0</color>
+    <color name="divider_light">#E0E0E0</color>
+    <color name="search_field_bg">#FFFFFF</color>
+    <color name="search_cursor">#5C6BC0</color>
+    <color name="settings_pill">#F5F5FF</color>
+    <color name="nav_button_bg">#CC616161</color>
+    <color name="audio_button_bg">#3F51B5</color>
+    <color name="audio_button_disabled">#B0BEC5</color>
+    <color name="seek_track">#C5CAE9</color>
+    <color name="seek_active">#3F51B5</color>
+    <color name="dialog_surface">#FFFFFF</color>
+    <color name="dialog_button">#5C6BC0</color>
+    <color name="splash_bg">#5C6BC0</color>
+    <color name="switch_on_thumb">#3F51B5</color>
+    <color name="switch_on_track">#9FA8DA</color>
+    <color name="switch_off_thumb">#ECECEC</color>
+    <color name="switch_off_track">#BDBDBD</color>
+</resources>

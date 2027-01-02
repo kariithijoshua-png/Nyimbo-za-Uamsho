@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nyimbo Za Uamsho</string>
+    <string name="splash_slogan">Karibu tumsifu Mungu\nkwa nyimbo.</string>
+    <string name="search_hint">Tafuta wimbo</string>
+    <string name="sidebar_heading">Orodha ya nyimbo</string>
+    <string name="settings">Mipangilio</string>
+    <string name="exit_question">Unataka kuondoka?</string>
+    <string name="yes">Ndio</string>
+    <string name="no">Hapana</string>
+    <string name="app_description">Kitabu hiki ni mkusanyiko wa nyimbo zilizotungwa na ndugu na dada zetu kutoka Kenya, Uganda na Tanzania. Zungumza nami kwa barua pepe (kariithi.joshua@gmail.com) au kwa nambari ya simu +254727221243.</string>
+    <string name="font_size_label">Ukubwa wa maandishi ya nyimbo</string>
+    <string name="page_transition_label">Mtindo wa mpito wa kurasa</string>
+    <string name="transition_flip">Flip (Pinduka)</string>
+    <string name="transition_slide">Slide (Teleza)</string>
+    <string name="transition_fade">Fade (Fifia)</string>
+    <string name="audio_download">Pakua</string>
+    <string name="audio_play">Cheza</string>
+    <string name="audio_pause">Simamisha</string>
+    <string name="audio_downloading">Inapakua...</string>
+    <string name="audio_downloading_percent">Inapakua %d%%</string>
+    <string name="audio_downloaded">Imepakuliwa</string>
+    <string name="audio_failed">Imeshindwa. Jaribu tena</string>
+    <string name="audio_zero">0:00</string>
+    <string name="audio_seek">Mstari wa wimbo</string>
+    <string name="favorites_title">Nyimbo pendwa</string>
+    <string name="favorite_add">Weka kwenye nyimbo pendwa</string>
+    <string name="favorite_remove">Ondoa kwenye nyimbo pendwa</string>
+    <string name="favorites_empty">Bado hujachagua wimbo pendwa.\nGusa ikoni ya moyo kando ya jina la wimbo ili kuuweka hapa.</string>
+    <string name="night_mode_label">Hali ya usiku</string>
+</resources>
